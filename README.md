@@ -70,15 +70,14 @@ Design Notes(What I learned):
 <img width="277" height="206" alt="second game over easy mode" src="https://github.com/user-attachments/assets/d1f6dcd5-3ce5-4529-98ab-39e253b7e84b" />
 
 <img width="401" height="299" alt="easy mode updated" src="https://github.com/user-attachments/assets/458370dc-f6e1-4d9a-8240-668e913d773e" />
+<img width="278" height="207" alt="out of attempts easy mode" src="https://github.com/user-attachments/assets/94db06d6-e1ad-4c0f-b277-b71625bca877" />
 
 
 
 <img width="398" height="299" alt="validity message EM" src="https://github.com/user-attachments/assets/2309e7d6-d19c-45e5-b08a-0070eb1b2ded" />
 <img width="397" height="297" alt="validity message EM (2)" src="https://github.com/user-attachments/assets/a5dd187f-9f0f-4ae0-88b1-c0d3751834d2" />
 
-<img width="404" height="300" alt="second correct EM" src="https://github.com/user-attachments/assets/9842a9e9-dc2a-4667-b8fd-938cfae534ec" />
-<img width="277" height="206" alt="second win game over easy mode" src="https://github.com/user-attachments/assets/c95153d3-b1da-480e-aa10-8bb745f99b78" />
-<img width="278" height="207" alt="out of attempts easy mode" src="https://github.com/user-attachments/assets/94db06d6-e1ad-4c0f-b277-b71625bca877" />
+
 
 <img width="402" height="301" alt="hard mode" src="https://github.com/user-attachments/assets/9202baf2-ddf0-423f-9f93-d98ca63bdd38" />
 
