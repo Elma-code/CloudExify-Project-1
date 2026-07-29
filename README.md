@@ -78,12 +78,14 @@ Design Notes(What I learned):
 <img width="398" height="296" alt="out of range attempt HM" src="https://github.com/user-attachments/assets/0e983666-9660-460a-8078-5d7c5dc6972a" />
 <img width="399" height="299" alt="out of range message HM" src="https://github.com/user-attachments/assets/42585d69-8edf-4ca9-b4c2-44674e7936fb" />
 
+<img width="277" height="175" alt="out of attempts hard mode" src="https://github.com/user-attachments/assets/42eec0d9-daa1-4512-a76a-d6ecf0124d7e" />
+
+
 <img width="402" height="297" alt="correct attempt HM" src="https://github.com/user-attachments/assets/83e3e4d9-a811-4363-9070-3d65dcdcd10d" />
 <img width="403" height="297" alt="game  over hard mode" src="https://github.com/user-attachments/assets/40fdb337-19b1-42fc-8f19-637c64eff081" />
 <img width="401" height="301" alt="selecting yes after wining round(main screen updated) hard mode" src="https://github.com/user-attachments/assets/962a36bf-62c9-4ac6-b66d-2b6af1a8e95a" />
 
-<img width="277" height="175" alt="out of attempts hard mode" src="https://github.com/user-attachments/assets/42eec0d9-daa1-4512-a76a-d6ecf0124d7e" />
-<img width="402" height="297" alt="correct attempt HM" src="https://github.com/user-attachments/assets/01fe740f-15f9-4186-92cb-b86519f63aae" />
+
 <img width="399" height="299" alt="INVALID INPUT ATTEMT" src="https://github.com/user-attachments/assets/19610bbe-6428-478a-8c52-6f09ec0061a4" />
 
 
