@@ -61,12 +61,25 @@ Design Notes(What I learned):
 <img width="399" height="300" alt="Out of Range Message Displayed" src="https://github.com/user-attachments/assets/5e3fb879-dc59-4957-89ae-1066d1406606" />
 <img width="399" height="300" alt="repeated guess easy mode" src="https://github.com/user-attachments/assets/009e08ca-7aec-4c38-bc60-f9d34d5b4cd6" />
 
+<img width="399" height="299" alt="corrrect guess easy mode" src="https://github.com/user-attachments/assets/f96d5a99-5bec-4c32-ac39-f9737eb7d658" />
+
+
+<img width="280" height="196" alt="game over easy mode" src="https://github.com/user-attachments/assets/d53175c4-244b-45b6-9c1b-019f0710d34c" />
+<img width="398" height="297" alt="selecting yes after wining round(main screen updated) easy mode" src="https://github.com/user-attachments/assets/05a1f059-2ffa-4662-b142-2699b78235f1" />
+<img width="404" height="300" alt="second correct EM" src="https://github.com/user-attachments/assets/880c539f-cba6-4462-a33e-ca2f9929a1a7" />
+<img width="277" height="206" alt="second game over easy mode" src="https://github.com/user-attachments/assets/d1f6dcd5-3ce5-4529-98ab-39e253b7e84b" />
+
+<img width="401" height="299" alt="easy mode updated" src="https://github.com/user-attachments/assets/458370dc-f6e1-4d9a-8240-668e913d773e" />
+
+
+
 <img width="398" height="299" alt="validity message EM" src="https://github.com/user-attachments/assets/2309e7d6-d19c-45e5-b08a-0070eb1b2ded" />
 <img width="397" height="297" alt="validity message EM (2)" src="https://github.com/user-attachments/assets/a5dd187f-9f0f-4ae0-88b1-c0d3751834d2" />
 
 <img width="404" height="300" alt="second correct EM" src="https://github.com/user-attachments/assets/9842a9e9-dc2a-4667-b8fd-938cfae534ec" />
 <img width="277" height="206" alt="second win game over easy mode" src="https://github.com/user-attachments/assets/c95153d3-b1da-480e-aa10-8bb745f99b78" />
 <img width="278" height="207" alt="out of attempts easy mode" src="https://github.com/user-attachments/assets/94db06d6-e1ad-4c0f-b277-b71625bca877" />
+
 <img width="402" height="301" alt="hard mode" src="https://github.com/user-attachments/assets/9202baf2-ddf0-423f-9f93-d98ca63bdd38" />
 
 
