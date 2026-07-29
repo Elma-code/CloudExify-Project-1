@@ -69,7 +69,6 @@ Design Notes(What I learned):
 <img width="278" height="207" alt="out of attempts easy mode" src="https://github.com/user-attachments/assets/94db06d6-e1ad-4c0f-b277-b71625bca877" />
 
 
-<img width="402" height="301" alt="hard mode" src="https://github.com/user-attachments/assets/9202baf2-ddf0-423f-9f93-d98ca63bdd38" />
 <img width="400" height="299" alt="hard mode guess" src="https://github.com/user-attachments/assets/9d08f13d-8f67-4894-9b09-f84d0e1b086f" />
 <img width="402" height="303" alt="hard mode hint" src="https://github.com/user-attachments/assets/4b5d102a-7a0b-45ba-8cb4-17186af95f23" />
 
