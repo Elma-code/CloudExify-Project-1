@@ -12,7 +12,7 @@ import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
 import java.util.List;
-
+//File Handling
 class ScoreRepository{
     static final int EASY = 1;
     static final int HARD = 2;
@@ -118,12 +118,17 @@ class ScoreRepository{
         public String displayleaderboard(int d){
         List <Integer> active=getLeaderboard(d); 
         StringBuilder sb =new StringBuilder("Top Scores: \n");
+        if (active.isEmpty()){
+            sb.append("No Scores Yet");
+        }else{
         for(int i=0; i<active.size();i++){
             sb.append((i+1)).append(". ").append(active.get(i)).append(" attempts\n");
+            }
         }
         return sb.toString();
     }
 }
+//Core Logic
 class Guess{
     private final ScoreRepository scores;
     private final Random random=new Random();
@@ -346,8 +351,13 @@ class GameFrame extends JFrame{
                     titlelabel.setText("Choose Difficulty");
                     ShowMenu.run();
                 }else{
-                    JOptionPane.showMessageDialog(this, "Goodbye! Thanks for Playing CloudExify Guess Game", "Guess Game", JOptionPane.PLAIN_MESSAGE);
-                    dispose();
+                    int goodbiChoice=JOptionPane.showConfirmDialog(this, "Goodbye! Thanks for Playing CloudExify Guess Game. Select OK to Exit Game ", "Guess Game", JOptionPane.OK_CANCEL_OPTION);
+                    if (goodbiChoice==JOptionPane.CANCEL_OPTION){
+                        titlelabel.setText("Choose Difficulty");
+                        ShowMenu.run();
+                    }else{
+                        dispose();
+                    }
                 }
             }
         });
@@ -365,7 +375,7 @@ class GameFrame extends JFrame{
     guessField.addActionListener(e-> guessButton.doClick());
     newGame.addActionListener(e->{
         gameStarted=false;
-        label.setText("Choose game mode");
+        label.setText(" New Game! Choose game mode");
         guessField.setText("");
         label.setText("");
         ShowMenu.run();
@@ -373,6 +383,7 @@ class GameFrame extends JFrame{
     setVisible(true);
     }
 }
+//Entry Point
 public class Game {
     public static void main(String[] args) {
         GameFrame G = new GameFrame();
