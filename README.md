@@ -1,52 +1,82 @@
-To: CloudExify Summer Internship 2026.
-From: CX-INT-2026-JAVA-0100.
-Date: July 29,2026.
-Subject: Number Guessing Game
-Introduction: 
+# CloudExify Guess Game — Project Report
+
+## Introduction: 
+  
   A no. guessing game built with Java-Swing, featuring difficulty modes, top scores, and a leader board, all of which are saved to disk 
   between sessions
-Main Options:
-Difficulty Choice (easy and hard)
-Other Options: 
-  Guess(triggered on enter)
-  New Game 
-  Replay 
-  Play Again?
-  Exiting options
-Features and Functions: 
-  Two Difficulty Modes: 
-    Easy: Guessing no. range= 1-50
-    Hard: Guessing no. range= 1-200
-  Ten attempts per round 
-  hints shown as Too High and Too Low
-  Already Guessed message displayed in case of repeated guess
-  Select within range message displayed when an out of range no. is guessed
-  Invalid input message displayed incase player attempts to enter anything other than a no.
-  Persistent best score per difficulty(bestscore_EASY.txt and bestscore_HARD.txt) stored to a local file and reloaded on startup
-  Top-5 best scores leader board, per difficulty (leaderboard_EASY.txt and leaderboard_HARD.txt)saved to disk and updated automatically
-  Replay and New Game options: Replay just refreshes the current selected difficulty by generating a new no. and turning the attempt count
-    back to zero, while New Game restarts the whole game taking the player back to Choose Difficulty/Mode
-  A Graphical Progress bar(tracks the attempts)
-  Game Over Window:
-    displaying the congradulatory message or out of attempts message revealing the secret no., the top scores (updated),  and a 
-    Play Again? option: 
-      if selected yes a new game is started
-      if selected no a goodbye message shown, if the player wishes to exit the game, ok button available, however in case of a change of 
+## Main Options:
+
+- **Difficulty Choice:** easy and hard
+
+## Other Options: 
+  
+  - Guess(triggered on enter)
+  - New Game 
+  - Replay 
+  - **Play Again?:**
+         yes/no
+  - **Exiting options:**
+         Exit, and Cancel
+## Features and Functions: 
+  ### Two Difficulty Modes: 
+    - Easy: Guessing no. range= 1-50
+    - Hard: Guessing no. range= 1-200
+
+  ### Gameplay
+  
+  - Ten attempts per round 
+  - Hints shown as Too High and Too Low
+  - "Already Guessed" message displayed in case of repeated guess
+  - "Select within range" message displayed when an out of range no. is guessed
+  - "Invalid input message" displayed incase player attempts to enter anything other than a no.
+  
+  ### Persistance
+  
+  - Persistent best score per difficulty(bestscore_EASY.txt and bestscore_HARD.txt) stored to a local file and reloaded on startup
+  - Top-5 best scores leader board, per difficulty (leaderboard_EASY.txt and leaderboard_HARD.txt)saved to disk and updated automatically
+  
+  ### Replay and New Game 
+  
+  - **Replay:**
+
+    Refreshes the current selected difficulty by generating a new no. and turning the attempt count
+    back to zero
+  - **New Game:**
+  
+     Restarts the whole game taking the player back to Choose Difficulty/Mode
+###  Progress bar
+
+  - A Graphical Progress bar(tracks the attempts)
+  
+  ### Game Over Window
+  
+    Displays the congradulatory message or out of attempts message revealing the secret no., the top scores (updated),  and a 
+     
+     **Play Again? option:** 
+      - If selected **yes** a new game is started
+      - If selected **no** a goodbye message shown, if the player wishes to exit the game, OK button is available. However in case of a change of 
       mind the player may select cancel and play again
-How to Run:
+
+## How to Run:
+  
   javac Game.java
   java Game
   No external dependencies — pure Java (Swing + standard library).
-Project Structure:
-  Classes and their	Responsibilities:
-    ScoreRepository:	Handles loading/saving best scores and leaderboards to text files
-    Guess:	Core game logic — generating the secret number, validating guesses, tracking attempts
-    GameFrame:	Swing GUI — menu screen, gameplay screen, and game-over dialog
-    Game:	Entry point (main)
-  The project follows a light separation of concerns:
+
+## Project Structure:
+
+  **Classes and their	Responsibilities:**
+    *
+    **ScoreRepository:**	Handles loading/saving best scores and leaderboards to text files
+    **Guess:**	Core game logic — generating the secret number, validating guesses, tracking attempts
+    **GameFrame:**	Swing GUI — menu screen, gameplay screen, and game-over dialog
+    **Game:**	Entry point (main)
+  *The project follows a light separation of concerns:*
     game logic and persistence are decoupled from the GUI, so the core game (Guess + ScoreRepository) 
     could be reused with a different front end (e.g., a console version) with minimal changes.
-Design Notes(What I learned):
+
+## Design Notes:
+
   Wrapping Text in <html> and using <br> instead of \n, as JLabel displays \n as a stray character and not as a line break by default
   Different if else syntax,(condition)?"if true": "if false". e.g: int m=(a==4)? "correct" : "wrong";
   Use of Runnable Lambdas (showPlayScreen, showMenu), thus preventing repetition and mistakes 
