@@ -19,8 +19,9 @@
          Exit, and Cancel
 ## Features and Functions: 
   ### Two Difficulty Modes: 
-    - Easy: Guessing no. range= 1-50
-    - Hard: Guessing no. range= 1-200
+  
+  - Easy: Guessing no. range= 1-50
+  - Hard: Guessing no. range= 1-200
 
   ### Gameplay
   
@@ -52,7 +53,8 @@
   
     Displays the congradulatory message or out of attempts message revealing the secret no., the top scores (updated),  and a 
      
-     **Play Again? option:** 
+  **Play Again? option:** 
+  
       - If selected **yes** a new game is started
       - If selected **no** a goodbye message shown, if the player wishes to exit the game, OK button is available. However in case of a change of 
       mind the player may select cancel and play again
